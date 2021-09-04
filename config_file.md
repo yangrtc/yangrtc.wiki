@@ -41,9 +41,13 @@ bgFilename=/home/jpg/02.jpeg //背景文件，目前支持jpeg
 rtmpPort=1935   //rtmp端口  
 httpPort=8090   //http端口  
 srtPort=8080    //srt端口  
-dataPort=9999   //信令和数据端口  
-rtmpServerIP=10.42.0.1  //rtmp服务地址  
-srtServerIP=10.42.0.1   //srt服务器地址  
+rtcPort=1985 //webrtc服务端口
+rtcLocalPort=16000 //webrtc本地端口号
+dataPort=9999 //信令和数据端口
+rtmpServerIP=10.42.0.1 //rtmp服务地址
+srtServerIP=10.42.0.1 //srt服务器地址
+rtcServerIP=10.42.0.1 //webrtc srs服务器地址
+ 
 httpServerIP=10.42.0.1   //http服务器地址  
 dataServerIP=10.42.0.1    //数据和信令服务器地址  
 logLevel=5  //日志级别 fatal/error/debug/info/trace  
