@@ -1,6 +1,6 @@
 
 [audio]//音频  
-sample=44100  //采样率
+sample=44100  //采样率  
 channel=2     //声道  
 bitrate=128  //码率  
 usingMono=0 //是否单声道（视频会议建议单声道）1:单声道 0：双声道  
