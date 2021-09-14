@@ -59,12 +59,12 @@ filePath=/home/recordfile  //保存文件路径
 roomId=1  //教室编号
 app=live //直播app名称
 
-[rtc]//webrtc配置
-sendTwcc=0 是否发送twcc
-mixAvqueue=1
-audioQueueCount=5
-vidoeQueueCount=5
-
+[rtc]//webrtc配置  
+sendTwcc=0 是否发送twcc  
+mixAvqueue=1  
+audioQueueCount=5  
+vidoeQueueCount=5  
+  
 [hd]//互动参数  
 meetingId=1001 //会议编号  
 classroomId=1 //教室编号  
