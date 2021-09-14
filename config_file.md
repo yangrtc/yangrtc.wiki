@@ -32,7 +32,7 @@ videoDecHwType=0  //0:软解 1:硬解
 vIndex=0        //摄像头编号  
 
 [sys]  
-transType=1 //1:Srt 0:Rtmp 2:webrtc(二期实现)  
+transType=1 //1:Srt 0:Rtmp 2:webrtc 
 hasVr=1 //启动Vr 1:启动 0:不启动  
 isMultCamera=1 //1:多个摄像头 0:单个摄像头  
 cameraIndexs=0,1,2 //支持多个摄像头，摄像头编号以逗号分割  
