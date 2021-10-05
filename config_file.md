@@ -13,7 +13,7 @@ audioDecoderType=0 //音频解码 0:AAc 1:Mp3 2:Speex 3:Opus
 audioCacheNum=100  
 audioCacheSize=100  
 audioPlayCacheNum=10  
-aIndex=1  //声卡声音采集编号  
+aIndex=-1  //声卡声音采集编号，-1为系统默认设备default  
 aSubIndex=0 //linux下，子设备编号  
 
 
